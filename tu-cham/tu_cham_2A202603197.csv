@@ -1,0 +1,7 @@
+﻿"nhom_ky_nang","buoi","diem_1_den_3","bang_chung (1 câu)","viec_cu_the_truoc_Day24"
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)","Day 16","3","Tôi đã thu thập và kiểm tra dữ liệu theo yêu cầu của bài.","Rà lại dữ liệu đã thu thập, ghi nhận mẫu thiếu hoặc không đúng yêu cầu trước Day 24."
+"Synthetic & domain gap","Day 17–18","3","Tôi đã tạo dữ liệu synthetic và so sánh khác biệt với dữ liệu thực.","So sánh một nhóm ảnh synthetic với ảnh thực và ghi lại các khác biệt chính trước Day 24."
+"Pipeline & active learning","Day 19","3","Tôi đã chạy pipeline và chọn mẫu cần bổ sung nhãn bằng active learning.","Chạy lại pipeline và rà danh sách mẫu được chọn để bổ sung nhãn trước Day 24."
+"Road elements & SVM","Day 20","3","Tôi đã thực hành phân loại thành phần đường giao thông bằng SVM.","Xem lại các mẫu SVM phân loại sai và ghi hướng cải thiện trước Day 24."
+"Gán nhãn DMS & OMS","Day 21–22","3","Tôi đã gán nhãn và kiểm tra dữ liệu DMS, OMS theo guideline.","Rà lại nhãn DMS/OMS theo guideline và ghi các trường hợp còn chưa rõ trước Day 24."
+"Cabin: thu, đồng ý, script QC","Day 23","3","Tôi đã tích hợp TODO-1–7, chạy QC và trực tiếp xác nhận 8 ca OMS.","Chạy lại QC cabin trên phiên bản tích hợp, đối chiếu report với issue và rà hồ sơ nộp trước Day 24."

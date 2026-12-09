@@ -13,3 +13,6 @@ __pycache__/
 /out/
 /local/
 tu_cham_*.csv
+
+# Shared self-assessments explicitly submitted by each member
+!/tu-cham/tu_cham_*.csv
