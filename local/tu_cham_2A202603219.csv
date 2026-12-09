@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,,
+Synthetic & domain gap,Day 17–18,2,,
+Pipeline & active learning,Day 19,2,,
+Road elements & SVM,Day 20,2,,
+Gán nhãn DMS & OMS,Day 21–22,2,,
+"Cabin: thu, đồng ý, script QC",Day 23,2,"Viết TODO-7 kiểm pose OMS (recall bắt buộc CAB-L01 84.6% -> 92.3%, script 40/40) và mở ảnh xác nhận 4 cờ pose CAB-B01 (MANH-001..004, PR #3).",Thêm kiểm điểm pose nằm trong box person để bắt skeleton lệch người mà script hiện bỏ lọt.
