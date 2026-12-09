@@ -85,7 +85,7 @@
 | Vũ Tiến Vinh | feat/vinh-seatbelt | TODO-6 |
 
 - Code đặt trong src/kiem_cabin.py, module thêm đặt trong src/ theo SUBMISSION.md.
-- Issue cá nhân đặt tại ket-qua/issue_list_<ten>.csv, ảnh tại ket-qua/issue/<ten>/; giữ nguyên bằng chứng của Nam và Khởi đã merge.
+- Issue, log và report cá nhân đặt tại ket-qua/ca-nhan/<MSSV>/; ảnh tại ket-qua/issue/<MSSV>/. Danh sách MSV xem ket-qua/ca-nhan/README.md.
 - Log/report luyện dùng tên có hậu tố cá nhân để tránh ghi đè; báo cáo cá nhân tại report/team/<MSSV>_<HoTen>.md.
 - Lead tổng hợp ket-qua/issue_list.csv, report_CAB-B01.csv và report/team/group_report.md sau khi tích hợp.
 - PR ghi rõ TODO đã làm, lệnh chạy, kết quả CAB-L01, bằng chứng và hạn chế; không yêu cầu một bước kiểm chéo giữa thành viên riêng.

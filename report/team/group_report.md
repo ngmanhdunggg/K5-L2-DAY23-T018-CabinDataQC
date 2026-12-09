@@ -20,9 +20,9 @@ CAB-L01: baseline precision 26,7%, recall 30,8%; sau tích hợp precision 89,7%
 - Ghép 48 dòng issue từ Nam (24), Khởi (8), Vinh (5), Mạnh (4), Dũng (7), mã không trùng; 47 cờ khác nhau của report cuối có issue đối ứng. Dòng còn lại I-DUNG-004 là cờ baseline đã hết, không tính vào mẫu report cuối.
 - Đủ issue đối ứng cho toàn bộ 11 cờ OMS cao; cả cờ pose mức tb cũng có bằng chứng. Ảnh và đường dẫn đã kiểm tồn tại; xem ket-qua/hien-tai/audit.json.
 - Kết luận trong hồ sơ bàn giao: 46 dòng loi_that, 2 hop_le. Đây là thống kê dòng issue, không phải precision đại diện toàn lô.
-- Dũng đã xem ảnh đại diện hoặc bảng bằng chứng và xác nhận đủ 48 dòng issue; 47 dòng đối ứng với 47 cờ riêng biệt của report cuối, I-DUNG-004 là cờ baseline đã hết. Bao phủ toàn bộ 11 cờ OMS cao. Không ghi nhận đã xem mọi frame của các đoạn video. Chi tiết: ket-qua/xac_nhan_dung.csv.
+- Dũng đã xem ảnh đại diện hoặc bảng bằng chứng và xác nhận đủ 48 dòng issue; 47 dòng đối ứng với 47 cờ riêng biệt của report cuối, I-DUNG-004 là cờ baseline đã hết. Bao phủ toàn bộ 11 cờ OMS cao. Không ghi nhận đã xem mọi frame của các đoạn video. Chi tiết: ket-qua/ca-nhan/2A202603197/xac_nhan_dung.csv.
 - I-DUNG-005: cờ trùng ghế đúng nhưng sửa seat của person18 từ S5 về S4, không xóa người. I-DUNG-006: Nguyễn Mạnh Dũng xác nhận sửa age=adult theo hướng dẫn học trên lớp; ghi nhận căn cứ người học, không suy đoán tuổi từ sơ đồ. I-DUNG-007: person85 thiếu belt trong JSON.
-- Mẫu ngoài cờ: Nam đối chiếu 5 file trong phạm vi phiếu/chia tập (ket-qua/mau_hop_le_ngoai_co_nam.csv), không thấy lỗi trong phạm vi đó. Chưa có mẫu ảnh/video ngoài cờ đủ cơ sở ước lượng lỗi nhãn lọt toàn lô; không ghi tỷ lệ lỗi lọt bằng 0.
+- Mẫu ngoài cờ: Nam đối chiếu 5 file trong phạm vi phiếu/chia tập (ket-qua/ca-nhan/2A202603268/mau_hop_le_ngoai_co_nam.csv), không thấy lỗi trong phạm vi đó. Chưa có mẫu ảnh/video ngoài cờ đủ cơ sở ước lượng lỗi nhãn lọt toàn lô; không ghi tỷ lệ lỗi lọt bằng 0.
 
 ## 3. Rủi ro và giới hạn
 

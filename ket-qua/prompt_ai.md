@@ -40,7 +40,7 @@ Fixture mặc định: file `clip.mp4`, `person_id=P1`, `source=real`, `consent_
 | not_withdrawn | Phiếu hieu_luc, ngay_rut trống | 0 cờ | PASS, 0 cờ |
 | shared_valid_consent | Hai file cùng P1 dùng phiếu C1 hợp lệ | 0 cờ | PASS, 0 cờ |
 
-Tổng: **5/5 cờ ở bộ sai; 0 cờ ở bộ đúng; 10/10 ca PASS**. Fixture/test nằm trong `tests/test_hoso.py`; kết quả tái tạo tại `ket-qua/thu_prompt_nam.csv`. Các test bổ sung kiểm riêng từng ô tick, `nguoi_tick=nhan_vien`, train/test leakage, train/val hợp lệ, ô 0 clip và ô bằng mục tiêu.
+Tổng: **5/5 cờ ở bộ sai; 0 cờ ở bộ đúng; 10/10 ca PASS**. Fixture/test nằm trong `tests/test_hoso.py`; kết quả tái tạo tại `ket-qua/ca-nhan/2A202603268/thu_prompt_nam.csv`. Các test bổ sung kiểm riêng từng ô tick, `nguoi_tick=nhan_vien`, train/test leakage, train/val hợp lệ, ô 0 clip và ô bằng mục tiêu.
 
 ### Code đã thay đổi và giới hạn
 
@@ -101,7 +101,7 @@ Các ca ở `PROMPT_CASES` trong `tests/test_todo6.py`; ảnh giả lập 64×64
 | DUNG-4 | Cổ tay trong mask nhưng occluded=1 | 0 | 0 |
 | DUNG-5 | Cổ tay trong mask nhưng outside=1 | 0 | 0 |
 
-Kết quả: bộ SAI có đủ **5/5 cờ**, bộ ĐÚNG có **0/5 cờ**. Chi tiết máy đọc được: `ket-qua/vinh/thu_prompt.json`.
+Kết quả: bộ SAI có đủ **5/5 cờ**, bộ ĐÚNG có **0/5 cờ**. Chi tiết máy đọc được: `ket-qua/ca-nhan/2A202603269/thu_prompt.json`.
 
 Lệnh: `python -m unittest discover -s tests -p test_todo6.py -v`.
 Thử bổ sung: đúng 30% không cờ, 40% có cờ, mẫu số là mask nhỏ hơn; union đa polygon; cổ tay âm/thiếu tọa độ; không trộn ảnh; lap không chịu quy tắc phủ cổ tay.
@@ -112,4 +112,4 @@ Thử bổ sung: đúng 30% không cờ, 40% có cờ, mẫu số là mask nhỏ
 - Bản triển khai dùng raster polygon thay vì bbox; Visible cần cả hai trạng thái bằng 0. Kiểm biên tọa độ trước khi truy cập NumPy để tọa độ âm không trỏ sang cuối ảnh. Dùng so nguyên `overlap*10 > smaller*3` cho ngưỡng nghiêm ngặt.
 - Bộ thử không phát hiện lỗi cần sửa tiếp trong hàm sau triển khai; không tự khai một vòng sửa AI không xảy ra. Ảnh minh chứng được chỉnh ROI và tách chú thích sau khi thấy crop đầu của image 19 chưa chứa vùng lỗi; việc đó không đổi thuật toán hoặc dữ liệu nhãn.
 - Trên CAB-L01: riêng TODO-6 tạo 4 cờ, khớp 2/2 lỗi TODO-6 trong đáp án, 2 cờ không khớp loại lỗi (precision 50%, recall 100%). Image 3 cần sửa seat; image 13 cần xem belt do thân bị che. Giữ kết quả này, không bỏ quy tắc để tăng điểm trên đáp án luyện.
-- Trên CAB-B01 không có đáp án: 5 cờ là yêu cầu xem ảnh, không phải precision/recall đã biết. Kết quả đối chiếu ảnh ban đầu sau bàn giao, Nguyễn Mạnh Dũng đã xem và xác nhận cả 5 ca VINH-001–005 trong chat. Xem ket-qua/xac_nhan_dung.csv; không ghi nhận thay Vinh/Nam đã xác nhận.
+- Trên CAB-B01 không có đáp án: 5 cờ là yêu cầu xem ảnh, không phải precision/recall đã biết. Kết quả đối chiếu ảnh ban đầu sau bàn giao, Nguyễn Mạnh Dũng đã xem và xác nhận cả 5 ca VINH-001–005 trong chat. Xem ket-qua/ca-nhan/2A202603197/xac_nhan_dung.csv; không ghi nhận thay Vinh/Nam đã xác nhận.

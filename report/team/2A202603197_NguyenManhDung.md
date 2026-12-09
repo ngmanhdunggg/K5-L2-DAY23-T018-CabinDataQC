@@ -15,7 +15,7 @@
 - Baseline CAB-L01: 30 cờ, 8 lỗi bắt đúng, 22 cờ nhầm; precision bắt buộc 26,7%, recall 30,8%, chưa đạt mục tiêu. Xem ket-qua/baseline/grader_CAB-L01.txt.
 - Baseline CAB-B01: 64 cờ (59 hồ sơ, 2 DMS, 3 OMS), đều mức cao. Chưa coi đây là report cuối.
 - Chạy thành công ba lệnh demo xem.py: EAR cab_9002, DMS cab_9002 frame 85, OMS ảnh 9; tạo được PNG. Việc xuất ảnh không đồng nghĩa đã kiểm tay tất cả cờ ảnh.
-- Đối chiếu trực tiếp manifest CAB-B01 và ghi 4 issue I-DUNG-001–004 trong ket-qua/issue_list_dung.csv: 2 lỗi thật, 2 hợp lệ.
+- Đối chiếu trực tiếp manifest CAB-B01 và ghi 4 issue I-DUNG-001–004 trong ket-qua/ca-nhan/2A202603197/issue_list_dung.csv: 2 lỗi thật, 2 hợp lệ.
 
 ## Điều rút ra
 
@@ -31,4 +31,4 @@ Cờ danh tính cho cab_2019.mp4 là nhầm: ghi chú chỉ nói “GPS tắt kh
 
 ## Xác nhận và việc còn lại
 
-Đã xem ảnh đại diện hoặc bảng bằng chứng và xác nhận đủ 48 dòng issue trong chat (47 cờ report cuối và 1 cờ baseline). Toàn bộ OMS cao đã được bao phủ; không khai đã xem mọi frame video. Ca tuổi được xác nhận theo hướng dẫn trên lớp. Chi tiết lưu trong ket-qua/xac_nhan_dung.csv. Ô 5 đã điền đủ, chưa nộp LMS. Dữ liệu đầu vào lab giữ nguyên; các hướng sửa được ghi trong issue, chưa phải bản nhãn đã sửa.
+Đã xem ảnh đại diện hoặc bảng bằng chứng và xác nhận đủ 48 dòng issue trong chat (47 cờ report cuối và 1 cờ baseline). Toàn bộ OMS cao đã được bao phủ; không khai đã xem mọi frame video. Ca tuổi được xác nhận theo hướng dẫn trên lớp. Chi tiết lưu trong ket-qua/ca-nhan/2A202603197/xac_nhan_dung.csv. Ô 5 đã điền đủ, chưa nộp LMS. Dữ liệu đầu vào lab giữ nguyên; các hướng sửa được ghi trong issue, chưa phải bản nhãn đã sửa.

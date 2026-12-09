@@ -19,11 +19,11 @@ def read(path):
 
 def main():
     q = ROOT / 'ket-qua'
-    archive = q / 'issue_list_vinh.csv'
+    archive = q / 'ca-nhan/2A202603269/issue_list_vinh.csv'
     if not archive.exists():
         shutil.copy2(q / 'issue_list.csv', archive)
-    sources = ['issue_list_nam.csv', 'issue_list_dms_khoi.csv',
-               'issue_list_manh.csv', 'issue_list_vinh.csv', 'issue_list_dung.csv']
+    sources = ['ca-nhan/2A202603268/issue_list_nam.csv', 'ca-nhan/2A202603290/issue_list_dms_khoi.csv',
+               'ca-nhan/2A202603219/issue_list_manh.csv', 'ca-nhan/2A202603269/issue_list_vinh.csv', 'ca-nhan/2A202603197/issue_list_dung.csv']
     rows = [r for source in sources for r in read('ket-qua/' + source)]
     cols = list(rows[0])
     extra = [
@@ -37,18 +37,21 @@ def main():
          'Bổ sung belt theo dây nhìn thấy sau rà soát; không sửa đầu vào lab',
          'JSON thiếu belt ở person85; ảnh thấy dây chéo và dây ngang cùng S2.'),
     ]
-    evidence = q / 'issue/dung'
+    evidence = q / 'issue/2A202603197'
     evidence.mkdir(parents=True, exist_ok=True)
     for issue, image, pos, rule, decision, action, note in extra:
         target = evidence / f'oms_{image}.png'
-        shutil.copy2(ROOT / f'xem_oms_{image}.png', target)
+        if not target.exists():
+            import xem
+            xem.xem_oms(str(ROOT / 'lo/CAB-B01'), int(image))
+            shutil.copy2(ROOT / f'xem_oms_{image}.png', target)
         values = [issue, 'oms', image, pos, target.relative_to(ROOT).as_posix(),
                   'Bài 1 · Day22-OMS; sơ đồ ghế CAB-B01', decision, action,
                   'Nguyễn Mạnh Dũng', rule, note + ' Lead đối chiếu ảnh mô phỏng bằng AI; chưa phải xác nhận trực tiếp của sinh viên.']
         rows.append(dict(zip(cols, values)))
-    confirmations = q / 'xac_nhan_dung.csv'
+    confirmations = q / 'ca-nhan/2A202603197/xac_nhan_dung.csv'
     if confirmations.exists():
-        confirmed = {r['ma_issue']: r for r in read('ket-qua/xac_nhan_dung.csv')}
+        confirmed = {r['ma_issue']: r for r in read('ket-qua/ca-nhan/2A202603197/xac_nhan_dung.csv')}
         rows = [confirmed.get(r['ma_issue'], r) for r in rows]
     ids = [r['ma_issue'] for r in rows]
     if len(ids) != len(set(ids)):

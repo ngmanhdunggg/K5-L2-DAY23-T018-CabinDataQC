@@ -19,7 +19,7 @@ Tôi nối mỗi box `person` trong `instances_default.json` với `pose_points.
 
 Hàm cố ý **không kiểm cổ tay hay khuỷu**: khoanh tay làm cổ tay bắt chéo, và đó là ca hợp lệ (`CAB-L01-024`, ảnh 11, ann=63 không bị cờ).
 
-**Kết quả trên lô luyện `luyen/CAB-L01`** (chi tiết trong `ket-qua/ket_qua_luyen_manh.txt`, report tại `ket-qua/report_CAB-L01_sau_manh.csv`):
+**Kết quả trên lô luyện `luyen/CAB-L01`** (chi tiết trong `ket-qua/ca-nhan/2A202603219/ket_qua_luyen_manh.txt`, report tại `ket-qua/ca-nhan/2A202603219/report_CAB-L01_sau_manh.csv`):
 
 | | Trước TODO-7 | Sau TODO-7 |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ TODO-7 không gây cờ nhầm nào. Cờ nhầm duy nhất còn lại là `CAB-
 
 ### 2. Kiểm tay cờ pose trên lô `lo/CAB-B01`
 
-Tôi chạy script trên lô chấm (`ket-qua/report_CAB-B01_manh.csv`) được 4 cờ pose, trong đó 3 cờ mức `cao`. Tôi mở cả 4 bằng `python src/xem.py oms lo/CAB-B01 <image_id>`, cắt vùng lỗi vào `ket-qua/issue/manh/` và ghi vào `ket-qua/issue_list_manh.csv`:
+Tôi chạy script trên lô chấm (`ket-qua/ca-nhan/2A202603219/report_CAB-B01_manh.csv`) được 4 cờ pose, trong đó 3 cờ mức `cao`. Tôi mở cả 4 bằng `python src/xem.py oms lo/CAB-B01 <image_id>`, cắt vùng lỗi vào `ket-qua/issue/manh/` và ghi vào `ket-qua/ca-nhan/2A202603219/issue_list_manh.csv`:
 
 - `MANH-001` (ảnh 23, ann=160, `pose_dao_lr`): người ghế S2 bị đánh số ngược cả người. Điểm chẵn (R) nằm bên trái ảnh, ngược với người S1 cùng ảnh. Cần đổi lại số theo ảnh (`oms_23_ann160.png`).
 - `MANH-002` (ảnh 26, ann=180, `pose_occ_out`): điểm 14 (gối) nằm trong khung, bị lưng ghế trước che. Cần ghi `occluded=1, outside=0`, giống điểm 15 đối xứng (`oms_26_ann180.png`).

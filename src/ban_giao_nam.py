@@ -15,7 +15,7 @@ import cham_report as grade
 import kiem_cabin as qc
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "ket-qua"
+OUT = ROOT / "ket-qua/ca-nhan/2A202603268"
 RULES = {"thieu_phieu", "phieu_khong_ton_tai", "phieu_sai_nguoi", "phieu_khong_hop_le",
          "synth_trong_test", "ro_ri_nguoi", "o_thieu"}
 
@@ -33,7 +33,7 @@ def write(path, rows, fields=None):
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     base = ROOT / "lo/CAB-B01/hoso"
     manifest = read(base / "manifest.csv")
     by_file = {r["file"]: r for r in manifest}
@@ -52,7 +52,7 @@ def main():
                               files=";".join(files)))
     write(OUT / "ma_tran_CAB-B01_nam.csv", cells)
     matrix = {f"{r['phu_kien']}|{r['light']}": r for r in cells}
-    report = read(OUT / "report_CAB-B01.csv")
+    report = read(ROOT / "ket-qua/report_CAB-B01.csv")
     issues = []
     for flag in report:
         rule, obj = flag["quy_tac"], flag["doi_tuong"]
@@ -102,7 +102,7 @@ def main():
             assert cell["thieu"] > 0
             evidence = (f"lo/CAB-B01/hoso/manifest.csv source=real/light; nguoi_tham_gia.csv person_id/phu_kien; "
                         f"muc_tieu.json muc_tieu_moi_o={cell['muc_tieu']}; ô={flag['vi_tri']}, đếm={cell['so_clip_real']}; "
-                        "ket-qua/ma_tran_CAB-B01_nam.csv cột files chứa toàn bộ khóa dòng")
+                        "ket-qua/ca-nhan/2A202603268/ma_tran_CAB-B01_nam.csv cột files chứa toàn bộ khóa dòng")
             action = f"Bổ sung ít nhất {cell['thieu']} clip real đúng ô và hồ sơ hợp lệ; không bù bằng synthetic."
             clause = "Ô 1 · Day23 · ma trận chỉ đếm clip thật theo phụ kiện × ánh sáng"
         issues.append(dict(ma_issue=f"NAM-{len(issues)+1:03d}", phan="hoso", doi_tuong=obj,
