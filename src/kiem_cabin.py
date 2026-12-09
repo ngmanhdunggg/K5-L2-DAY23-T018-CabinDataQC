@@ -190,7 +190,61 @@ def todo6_bai2_mat_na(L):
     - hai mặt nạ trùng nhau > 30% diện tích mặt nạ nhỏ hơn.
     Gợi ý: vẽ polygon ra ảnh nhị phân bằng PIL.ImageDraw.polygon rồi so pixel (numpy).
     """
-    pass
+    import numpy as np
+    from PIL import Image, ImageDraw
+
+    images = {im["id"]: im for im in L["coco"]["images"]}
+    for img, anns in L["anh"].items():
+        people = [a for a in anns if L["ten_lop"][a["category_id"]] == "person"]
+        belts = [a for a in anns if L["ten_lop"][a["category_id"]] == "seatbelt"]
+        width, height = images[img]["width"], images[img]["height"]
+        masks = {}
+        for a in belts:
+            raster = Image.new("1", (width, height), 0)
+            draw = ImageDraw.Draw(raster)
+            for poly in a["segmentation"]:
+                draw.polygon(list(zip(poly[::2], poly[1::2])), fill=1)
+            masks[a["id"]] = np.asarray(raster, dtype=bool)
+
+        diagonal = [a for a in belts if a.get("attributes", {}).get("part") == "diagonal"]
+        seats_with_diagonal = {a.get("attributes", {}).get("seat") for a in diagonal
+                               if masks[a["id"]].any()}
+        for p in people:
+            at = p.get("attributes", {})
+            if at.get("belt") == "fastened" and at.get("seat") and at["seat"] not in seats_with_diagonal:
+                flag("oms", img, f"ann={p['id']}", "thieu_mat_na", "cao", "Bài 2",
+                     f"person {p['id']}: belt=fastened, ghế {at['seat']} thiếu mặt nạ diagonal")
+
+        # Chỉ lấy cổ tay Visible của person trong chính ảnh này, kể cả tay từ ghế khác.
+        wrists = []
+        for p in people:
+            for point in (10, 11):
+                r = L["pose"].get(p["id"], {}).get(point)
+                if not r or r["occluded"] != "0" or r["outside"] != "0" or not r["x"] or not r["y"]:
+                    continue
+                x, y = float(r["x"]), float(r["y"])
+                if math.isfinite(x) and math.isfinite(y) and 0 <= x < width and 0 <= y < height:
+                    wrists.append((p["id"], point, x, y))
+        for a in diagonal:
+            hits = [(pid, point, x, y) for pid, point, x, y in wrists if masks[a["id"]][int(y), int(x)]]
+            if hits:
+                ids = [a["id"]] + sorted({pid for pid, _, _, _ in hits})
+                detail = "; ".join(f"person {pid} điểm {point} Visible ({x:g},{y:g})"
+                                   for pid, point, x, y in hits)
+                flag("oms", img, "ann=" + ";".join(map(str, ids)), "mat_na_phu_tay", "cao", "Bài 2",
+                     f"mặt nạ diagonal {a['id']} phủ cổ tay: {detail}; cần mở ảnh xác nhận")
+
+        areas = {ann_id: int(mask.sum()) for ann_id, mask in masks.items()}
+        for i, a in enumerate(belts):
+            for b in belts[i + 1:]:
+                smaller = min(areas[a["id"]], areas[b["id"]])
+                if not smaller:
+                    continue
+                overlap = int(np.count_nonzero(masks[a["id"]] & masks[b["id"]]))
+                if overlap * 10 > smaller * 3:
+                    flag("oms", img, f"ann={a['id']};{b['id']}", "mat_na_trung", "cao", "Bài 2",
+                         f"mặt nạ {a['id']}/{b['id']}: giao {overlap}/{smaller} pixel "
+                         f"= {overlap / smaller:.1%} diện tích mặt nạ nhỏ hơn (>30%); cần mở ảnh xác nhận")
 
 def todo7_bai4_pose(L):
     """TODO-7 (Bài 4, pose 17 điểm, L = trái ảnh = số lẻ).

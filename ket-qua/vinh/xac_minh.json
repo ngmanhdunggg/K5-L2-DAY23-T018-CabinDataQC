@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "tests": 15,
+  "flags_CAB_B01": 69,
+  "flags_TODO6": 5,
+  "issues": 5,
+  "private_rows": 6,
+  "changed_functions": [
+    "todo6_bai2_mat_na"
+  ],
+  "raw_data_unchanged": true,
+  "human_review_signed": false,
+  "todo7_code_review": "pending_implementation",
+  "sha256": {
+    "src/kiem_cabin.py": "8e1062d487116e5f51cc5b19e7e5f85ae7de7faa2e94fe8ef662d47c635cd635",
+    "ket-qua/report_CAB-B01.csv": "6c1e296bb7be67750dd97d0f33fac49ac338ba89a2fcf7bee32314b51d2e95e7",
+    "ket-qua/issue_list.csv": "93a891852ff5c14179412243aff42f10992a73cd6f45575a8a93b0cd9c4cd431",
+    "tests/test_todo6.py": "57164561327cf0e9cf2df8f6bd17c868a0aca6accce09024133ac8cb2d5a58b7"
+  }
+}

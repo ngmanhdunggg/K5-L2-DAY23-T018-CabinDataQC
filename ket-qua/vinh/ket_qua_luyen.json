@@ -1,0 +1,26 @@
+{
+  "truoc": {
+    "so_co": 30,
+    "tp": 8,
+    "fp": 22,
+    "tong_loi_bat_buoc": 26,
+    "precision": 0.26666666666666666,
+    "recall": 0.3076923076923077
+  },
+  "sau": {
+    "so_co": 34,
+    "tp": 10,
+    "fp": 24,
+    "tong_loi_bat_buoc": 26,
+    "precision": 0.29411764705882354,
+    "recall": 0.38461538461538464
+  },
+  "TODO6_luyen": {
+    "so_co": 4,
+    "tp": 2,
+    "fp_theo_dap_an": 2,
+    "tong_loi_TODO6": 2,
+    "precision": 0.5,
+    "recall": 1.0
+  }
+}

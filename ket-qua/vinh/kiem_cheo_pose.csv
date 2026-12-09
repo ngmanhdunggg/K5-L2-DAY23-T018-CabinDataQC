@@ -1,0 +1,9 @@
+lo,image_id,person_ann_id,quy_tac,bang_chung,trang_thai
+luyen/CAB-L01,10,54,pose_dao_lr,x(7)=1062.3 >= x(6)=888.5; can doi chieu anh,doi_chieu_doc_lap_chua_duyet_code_TODO7
+luyen/CAB-L01,10,54,pose_dao_lr,x(13)=1030.9 >= x(12)=916.4; can doi chieu anh,doi_chieu_doc_lap_chua_duyet_code_TODO7
+luyen/CAB-L01,12,69,pose_thieu_scope,Visible=5; con moc dau; scope=[''],doi_chieu_doc_lap_chua_duyet_code_TODO7
+lo/CAB-B01,23,160,pose_dao_lr,x(7)=391.1 >= x(6)=219.1; can doi chieu anh,doi_chieu_doc_lap_chua_duyet_code_TODO7
+lo/CAB-B01,23,160,pose_dao_lr,x(13)=359.5 >= x(12)=247.9; can doi chieu anh,doi_chieu_doc_lap_chua_duyet_code_TODO7
+lo/CAB-B01,26,180,pose_occ_out,point=14; occluded=1; outside=1,doi_chieu_doc_lap_chua_duyet_code_TODO7
+lo/CAB-B01,28,194,pose_thieu_scope,Visible=5; con moc dau; scope=[''],doi_chieu_doc_lap_chua_duyet_code_TODO7
+lo/CAB-B01,31,206,thieu_pose,person_ann_id khong co dong pose,doi_chieu_doc_lap_chua_duyet_code_TODO7

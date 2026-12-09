@@ -1,0 +1,5 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+oms,3,ann=19,thieu_mat_na,cao,Bài 2,"person 19: belt=fastened, ghế S4 thiếu mặt nạ diagonal"
+oms,8,ann=43,thieu_mat_na,cao,Bài 2,"person 43: belt=fastened, ghế S1 thiếu mặt nạ diagonal"
+oms,9,ann=49;48,mat_na_phu_tay,cao,Bài 2,"mặt nạ diagonal 49 phủ cổ tay: person 48 điểm 10 Visible (995,598.6); cần mở ảnh xác nhận"
+oms,13,ann=73,thieu_mat_na,cao,Bài 2,"person 73: belt=fastened, ghế S4 thiếu mặt nạ diagonal"

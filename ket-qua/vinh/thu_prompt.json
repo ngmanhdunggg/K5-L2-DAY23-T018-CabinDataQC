@@ -1,0 +1,82 @@
+[
+  {
+    "ca": "SAI-1",
+    "ky_vong": [
+      "thieu_mat_na"
+    ],
+    "thuc_te": [
+      "thieu_mat_na"
+    ],
+    "dat": true
+  },
+  {
+    "ca": "SAI-2",
+    "ky_vong": [
+      "thieu_mat_na"
+    ],
+    "thuc_te": [
+      "thieu_mat_na"
+    ],
+    "dat": true
+  },
+  {
+    "ca": "SAI-3",
+    "ky_vong": [
+      "thieu_mat_na"
+    ],
+    "thuc_te": [
+      "thieu_mat_na"
+    ],
+    "dat": true
+  },
+  {
+    "ca": "SAI-4",
+    "ky_vong": [
+      "mat_na_phu_tay"
+    ],
+    "thuc_te": [
+      "mat_na_phu_tay"
+    ],
+    "dat": true
+  },
+  {
+    "ca": "SAI-5",
+    "ky_vong": [
+      "mat_na_trung"
+    ],
+    "thuc_te": [
+      "mat_na_trung"
+    ],
+    "dat": true
+  },
+  {
+    "ca": "DUNG-1",
+    "ky_vong": [],
+    "thuc_te": [],
+    "dat": true
+  },
+  {
+    "ca": "DUNG-2",
+    "ky_vong": [],
+    "thuc_te": [],
+    "dat": true
+  },
+  {
+    "ca": "DUNG-3",
+    "ky_vong": [],
+    "thuc_te": [],
+    "dat": true
+  },
+  {
+    "ca": "DUNG-4",
+    "ky_vong": [],
+    "thuc_te": [],
+    "dat": true
+  },
+  {
+    "ca": "DUNG-5",
+    "ky_vong": [],
+    "thuc_te": [],
+    "dat": true
+  }
+]

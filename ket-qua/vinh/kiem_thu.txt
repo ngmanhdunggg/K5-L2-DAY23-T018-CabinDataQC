@@ -1,0 +1,20 @@
+test_csv_bom_and_invalid_position (test_qc.GradingTest.test_csv_bom_and_invalid_position) ... ok
+test_duplicate_and_clip_warning_do_not_increase_recall (test_qc.GradingTest.test_duplicate_and_clip_warning_do_not_increase_recall) ... ok
+test_optional_false_positive_does_not_lower_required_precision (test_qc.GradingTest.test_optional_false_positive_does_not_lower_required_precision) ... ok
+test_overlapping_location_does_not_match_other_type (test_qc.GradingTest.test_overlapping_location_does_not_match_other_type) ... ok
+test_report_comparison_ignores_order_and_preserves_counts_and_evidence (test_qc.GradingTest.test_report_comparison_ignores_order_and_preserves_counts_and_evidence) ... ok
+test_thresholds_are_closed_at_lower_bound (test_qc.GradingTest.test_thresholds_are_closed_at_lower_bound) ... ok
+test_ffmpeg_no_output_is_an_error (test_qc.StudentToolsTest.test_ffmpeg_no_output_is_an_error) ... ok
+test_missing_age_can_be_reported_alongside_duplicate_seat (test_qc.StudentToolsTest.test_missing_age_can_be_reported_alongside_duplicate_seat) ... ok
+test_five_errors_and_five_valid_cases (test_todo6.SeatbeltTest.test_five_errors_and_five_valid_cases) ... ok
+test_lap_does_not_trigger_wrist_rule_and_blank_points_are_skipped (test_todo6.SeatbeltTest.test_lap_does_not_trigger_wrist_rule_and_blank_points_are_skipped) ... ok
+test_masks_and_wrists_do_not_leak_between_images (test_todo6.SeatbeltTest.test_masks_and_wrists_do_not_leak_between_images) ... ok
+test_multiple_polygons_are_united_and_wrists_grouped (test_todo6.SeatbeltTest.test_multiple_polygons_are_united_and_wrists_grouped) ... ok
+test_negative_wrist_does_not_wrap_to_last_pixel (test_todo6.SeatbeltTest.test_negative_wrist_does_not_wrap_to_last_pixel) ... ok
+test_overlap_uses_pixels_and_strict_thirty_percent (test_todo6.SeatbeltTest.test_overlap_uses_pixels_and_strict_thirty_percent) ... ok
+test_smaller_mask_area_is_denominator (test_todo6.SeatbeltTest.test_smaller_mask_area_is_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.148s
+
+OK
