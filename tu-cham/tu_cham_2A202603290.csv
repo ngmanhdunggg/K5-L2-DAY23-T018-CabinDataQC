@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,"Tôi đã hoàn thành bài thu thập dữ liệu theo yêu cầu và phân loại mẫu theo lỗi model.","Rà lại các tiêu chí chất lượng dữ liệu thu thập và ghi chú mẫu dễ thiếu trước Day 24."
+Synthetic & domain gap,Day 17–18,3,"Tôi đã làm quen dữ liệu synthetic và phân biệt domain gap cũng như quy tắc không đưa synthetic vào tập test.","Đối chiếu thêm vài ca khác biệt giữa ảnh synthetic và ảnh thực để tránh cờ nhầm trước Day 24."
+Pipeline & active learning,Day 19,3,"Tôi đã nắm quy trình chạy pipeline kiểm tra tự động và chọn mẫu cần con người rà lại theo độ ưu tiên.","Ôn lại cách chọn mẫu khó cho vòng lặp active learning trước Day 24."
+Road elements & SVM,Day 20,3,"Tôi đã hoàn thành bài thực hành nhận diện thành phần đường giao thông và đánh giá lỗi phân loại SVM.","Xem lại các trường hợp biên dễ phân loại nhầm ở bài Road elements trước Day 24."
+Gán nhãn DMS & OMS,Day 21–22,3,"Tôi nắm rõ quy ước nhãn DMS (eye/mouth/head/gaze, sự kiện 30 fps) và 50 điểm landmark mặt tính trái/phải theo ảnh.","Ôn lại nhanh quy tắc OMS (sơ đồ ghế, mặt nạ dây, pose 17 điểm) để kiểm chéo tốt hơn trước Day 24."
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Tôi đã hoàn thiện TODO-3/4/5 trong src/kiem_cabin.py (8/8 DMS bắt buộc trên CAB-L01, 0 cờ nhầm) và mở ảnh xác nhận 8 cờ DMS trên CAB-B01 gồm ca lóa kính cab_1003 và lỗi nhãn mắt cab_1004.","Kiểm tra lại kết quả tích hợp cuối trên CAB-B01 và nộp link fork kèm file tự chấm đúng hạn trước Day 24."
