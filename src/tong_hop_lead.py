@@ -46,6 +46,10 @@ def main():
                   'Bài 1 · Day22-OMS; sơ đồ ghế CAB-B01', decision, action,
                   'Nguyễn Mạnh Dũng', rule, note + ' Lead đối chiếu ảnh mô phỏng bằng AI; chưa phải xác nhận trực tiếp của sinh viên.']
         rows.append(dict(zip(cols, values)))
+    confirmations = q / 'xac_nhan_dung.csv'
+    if confirmations.exists():
+        confirmed = {r['ma_issue']: r for r in read('ket-qua/xac_nhan_dung.csv')}
+        rows = [confirmed.get(r['ma_issue'], r) for r in rows]
     ids = [r['ma_issue'] for r in rows]
     if len(ids) != len(set(ids)):
         raise ValueError('Mã issue trùng')
@@ -68,7 +72,8 @@ def main():
              'oms_high_uncovered': missing, 'manifest_rows': len(L['manifest']),
              'clips': len(L['frames']), 'frames': sum(map(len, L['frames'].values())),
              'images': len(L['coco']['images']), 'annotations': len(L['coco']['annotations']),
-             'note': 'Issue ghép từ bàn giao và đối chiếu AI, không chứng nhận sinh viên đã kiểm tay. Không cộng số issue thành precision đại diện toàn lô.'}
+             'confirmed_issue_rows': len(confirmed) if confirmations.exists() else 0,
+             'note': 'Xác nhận của Dũng lưu trong xac_nhan_dung.csv, theo ảnh đại diện/bảng đã trình bày; không xác nhận mọi frame video. Không cộng số issue thành precision đại diện toàn lô.'}
     (q / 'hien-tai/audit.json').write_text(json.dumps(audit, ensure_ascii=False, indent=2), encoding='utf-8')
     print(json.dumps(audit, ensure_ascii=False, indent=2))
 

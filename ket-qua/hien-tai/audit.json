@@ -1,9 +1,8 @@
 {
   "issues": 48,
   "decisions": {
-    "loi_that": 45,
-    "hop_le": 2,
-    "can_xac_nhan": 1
+    "loi_that": 46,
+    "hop_le": 2
   },
   "report_flags": 54,
   "covered_unique_flags": 47,
@@ -13,5 +12,6 @@
   "frames": 2880,
   "images": 40,
   "annotations": 264,
-  "note": "Issue ghép từ bàn giao và đối chiếu AI, không chứng nhận sinh viên đã kiểm tay. Không cộng số issue thành precision đại diện toàn lô."
+  "confirmed_issue_rows": 48,
+  "note": "Xác nhận của Dũng lưu trong xac_nhan_dung.csv, theo ảnh đại diện/bảng đã trình bày; không xác nhận mọi frame video. Không cộng số issue thành precision đại diện toàn lô."
 }

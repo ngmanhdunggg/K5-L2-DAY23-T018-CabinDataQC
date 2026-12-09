@@ -26,9 +26,9 @@ Cờ danh tính cho cab_2019.mp4 là nhầm: ghi chú chỉ nói “GPS tắt kh
 - Đã tích hợp TODO-1–7 từ bốn thành viên; xử lý merge TODO-7 của Mạnh, không thay dữ liệu đầu vào.
 - 19 test pass; CAB-L01 precision 89,7%, recall 100%, điểm luyện 40/40. Không đồng nhất với điểm chấm cuối CAB-B01.
 - Tái tạo report CAB-B01: 54 cờ; ghép 48 dòng issue, có 47 cờ khác nhau đối ứng, không thiếu issue cho 11 cờ OMS cao.
-- Bổ sung I-DUNG-005–007, ảnh tại ket-qua/issue/dung/: sai seat person18, ca tuổi tại S1 cần xác nhận, thiếu belt person85. Việc đối chiếu ảnh có AI hỗ trợ, chưa ghi nhận thay cho kiểm tay của sinh viên.
+- Bổ sung I-DUNG-005–007, ảnh tại ket-qua/issue/dung/: sai seat person18, ca tuổi tại S1 đã được Dũng xác nhận sửa adult theo hướng dẫn trên lớp, thiếu belt person85. Ảnh được AI hỗ trợ đối chiếu ban đầu; Dũng đã trực tiếp xem và xác nhận 3 ca I-DUNG-005–007 trong chat.
 - Hoàn thiện Ô 4 với quyết định Hold và giới hạn bằng chứng; lưu audit tự động và lệnh chạy lại.
 
-## Việc người học còn cần hoàn tất
+## Xác nhận và việc còn lại
 
-Xem và xác nhận trực tiếp bằng chứng được AI hỗ trợ, nhất là ca Vinh và ba ca OMS của lead; xử lý I-DUNG-006, xác nhận đủ mẫu kiểm tay theo yêu cầu bài. Tự điền Ô 5 và nộp riêng LMS. Không khai đã nộp hoặc đã kiểm tay khi chưa làm.
+Đã xem ảnh đại diện hoặc bảng bằng chứng và xác nhận đủ 48 dòng issue trong chat (47 cờ report cuối và 1 cờ baseline). Toàn bộ OMS cao đã được bao phủ; không khai đã xem mọi frame video. Ca tuổi được xác nhận theo hướng dẫn trên lớp. Chi tiết lưu trong ket-qua/xac_nhan_dung.csv. Ô 5 đã điền đủ, chưa nộp LMS. Dữ liệu đầu vào lab giữ nguyên; các hướng sửa được ghi trong issue, chưa phải bản nhãn đã sửa.
