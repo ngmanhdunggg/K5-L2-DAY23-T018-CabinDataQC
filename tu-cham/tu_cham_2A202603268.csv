@@ -1,0 +1,7 @@
+﻿nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,"Day16 RESULTS.md và ERROR_ANALYSIS.md ghi baseline 12/20, proposed 8/20 trên 817 ảnh; tôi phân biệt CLIP score với nhãn xác nhận.","Rà 5 mẫu chưa rõ và đề xuất tiêu chí chấp nhận người đi bộ trước Day 24."
+Synthetic & domain gap,Day 17–18,2,"Day18 REPORT.md ghi AP50 thật 51.8 với mix_200 so với 45.0 real_only; kết quả mosaic không cải thiện được giữ lại.","Đề xuất tập ảnh thật độc lập để đánh giá cấu hình synthetic trước Day 24."
+Pipeline & active learning,Day 19,2,"Day19 REPORT.md ghi train tăng 20→35→50 ảnh, test cố định 30 ảnh và mAP50 0.704→0.812; chưa chứng minh active learning hơn chọn ngẫu nhiên.","Lập đối chứng chọn ngẫu nhiên cùng ngân sách và seed trước Day 24."
+Road elements & SVM,Day 20,2,"TEAM.md giao tôi guideline/data lead và clip084/174; hiện có guideline_v0.md nhưng chưa đủ số đo QC/IAA để khẳng định chất lượng.","Rà frame 0–49 của hai clip và ghi edge case kèm Rule ID trước Day 24."
+Gán nhãn DMS & OMS,Day 21–22,2,"Day22 báo cáo cá nhân ghi vai trò reviewer; 20 ảnh OMS/8 ảnh pose có 0 ERROR và 8 REVIEW, tôi phân biệt kết quả checker với xác nhận gold.","Đối chiếu 2 skeleton OMS và các ca DMS cần review theo ảnh trước Day 24."
+"Cabin: thu, đồng ý, script QC",Day 23,2,"Tôi phụ trách TODO-1/2; báo cáo ghi 12 test pass, CAB-L01 đạt precision 94.1% và recall 61.5%, còn 24 issue hồ sơ CAB-B01 cần kiểm tay.","Xác nhận kiểm tay issue hồ sơ, phối hợp kiểm chéo và nộp Ô 5 riêng trước Day 24."
