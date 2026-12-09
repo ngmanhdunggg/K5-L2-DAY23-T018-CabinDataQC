@@ -444,7 +444,51 @@ def todo7_bai4_pose(L):
     - dưới 6 điểm Visible mà scope khác UNCERTAIN_SCOPE (khi còn mốc đầu 1–5);
     - L/R theo ảnh: x(7) < x(6) và x(13) < x(12). KHÔNG kiểm cổ tay: khoanh tay là hợp lệ.
     """
-    pass
+    ten = L["ten_lop"]
+
+    def co_toa_do(r):
+        return r["x"] != "" and r["y"] != "" and r["outside"] != "1"
+
+    def visible(r):
+        return co_toa_do(r) and r["occluded"] != "1"
+
+    for img, anns in L["anh"].items():
+        for a in anns:
+            if ten[a["category_id"]] != "person":
+                continue
+            aid = a["id"]
+            seat = a.get("attributes", {}).get("seat") or "?"
+            vt = f"ann={aid}"
+            # 1. Person không có skeleton nào (L["pose"] là defaultdict: dùng `in`, không tạo khoá mới)
+            if aid not in L["pose"] or not L["pose"][aid]:
+                flag("oms", img, vt, "thieu_pose", "cao", "Bài 4", f"person ghế {seat} không có skeleton pose")
+                continue
+            pts = L["pose"][aid]
+
+            # 2. Điểm vừa occluded=1 vừa outside=1
+            occ_out = sorted(p for p, r in pts.items() if r["occluded"] == "1" and r["outside"] == "1")
+            if occ_out:
+                flag("oms", img, vt, "pose_occ_out", "cao", "Bài 4",
+                     f"điểm {','.join(map(str, occ_out))} vừa occluded=1 vừa outside=1")
+
+            # 3. Dưới 6 điểm Visible, còn mốc đầu 1–5, mà chưa ghi UNCERTAIN_SCOPE
+            so_vis = sum(1 for r in pts.values() if visible(r))
+            con_dau = any(p in pts and visible(pts[p]) for p in MOC_DAU)
+            scopes = {r["scope"].strip() for r in pts.values() if r.get("scope", "").strip()}
+            if so_vis < NGUONG_POSE_VISIBLE and con_dau and "UNCERTAIN_SCOPE" not in scopes:
+                flag("oms", img, vt, "pose_thieu_scope", "tb", "Bài 4",
+                     f"pose ghế {seat} chỉ {so_vis}/17 điểm Visible mà không ghi UNCERTAIN_SCOPE")
+
+            # 4. Trái/phải theo ảnh: L = số lẻ = bên trái ảnh -> x(7) < x(6), x(13) < x(12).
+            #    Chỉ xét vai và hông; cổ tay bắt chéo (khoanh tay) là hợp lệ.
+            dao = []
+            for phai, trai, ten_cap in ((6, 7, "vai 6/7"), (12, 13, "hông 12/13")):
+                if phai in pts and trai in pts and co_toa_do(pts[phai]) and co_toa_do(pts[trai]):
+                    if float(pts[trai]["x"]) >= float(pts[phai]["x"]):
+                        dao.append(f"{ten_cap}: x({trai})={float(pts[trai]['x']):.1f} >= x({phai})={float(pts[phai]['x']):.1f}")
+            if dao:
+                flag("oms", img, vt, "pose_dao_lr", "cao", "Bài 4",
+                     f"pose ghế {seat} đảo L/R theo ảnh (L = số lẻ = trái ảnh): " + "; ".join(dao))
 
 # =====================================================================
 # TUỲ CHỌN (+)
