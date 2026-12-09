@@ -49,3 +49,7 @@ oms,19,ann=131;132,mat_na_trung,cao,Bài 2,mặt nạ 131/132: giao 1806/1971 pi
 oms,21,ann=146;145,mat_na_phu_tay,cao,Bài 2,"mặt nạ diagonal 146 phủ cổ tay: person 145 điểm 10 Visible (996.8,597); cần mở ảnh xác nhận"
 oms,33,ann=219,thieu_mat_na,cao,Bài 2,"person 219: belt=fastened, ghế S5 thiếu mặt nạ diagonal"
 oms,38,ann=246,thieu_mat_na,cao,Bài 2,"person 246: belt=fastened, ghế S4 thiếu mặt nạ diagonal"
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,pose ghế S2 đảo L/R theo ảnh (L = số lẻ = trái ảnh): vai 6/7: x(7)=391.1 >= x(6)=219.1; hông 12/13: x(13)=359.5 >= x(12)=247.9
+oms,26,ann=180,pose_occ_out,cao,Bài 4,điểm 14 vừa occluded=1 vừa outside=1
+oms,28,ann=194,pose_thieu_scope,tb,Bài 4,pose ghế S4 chỉ 5/17 điểm Visible mà không ghi UNCERTAIN_SCOPE
+oms,31,ann=206,thieu_pose,cao,Bài 4,person ghế S3 không có skeleton pose

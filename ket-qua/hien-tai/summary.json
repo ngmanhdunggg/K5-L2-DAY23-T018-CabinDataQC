@@ -1,0 +1,16 @@
+{
+  "script_sha256": "7818240ed617442db37382f15d5255e7ece88783ad347677f13f06369c193c64",
+  "pending_todos": [],
+  "CAB_B01_flags": 54,
+  "by_part": {
+    "hoso": 27,
+    "dms": 15,
+    "oms": 12
+  },
+  "high_by_part": {
+    "hoso": 24,
+    "dms": 13,
+    "oms": 11
+  },
+  "note": "Cờ chưa phải lỗi xác nhận. Chưa đủ điều kiện nộp nếu còn TODO hoặc thiếu kiểm tay."
+}

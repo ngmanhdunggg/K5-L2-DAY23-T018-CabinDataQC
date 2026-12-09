@@ -1,0 +1,24 @@
+{
+  "script_sha256": "b3866074eed82e824f3bdfabc805f9818a0093eef0f2856e5caa8e4b8973b0fa",
+  "pending_todos": [
+    "todo1_hoso_phieu",
+    "todo2_hoso_chia_tap_ma_tran",
+    "todo3_dms_su_kien_vs_frame",
+    "todo4_dms_ear",
+    "todo5_bai3_cau_truc",
+    "todo6_bai2_mat_na",
+    "todo7_bai4_pose"
+  ],
+  "CAB_B01_flags": 64,
+  "by_part": {
+    "hoso": 59,
+    "dms": 2,
+    "oms": 3
+  },
+  "high_by_part": {
+    "hoso": 59,
+    "dms": 2,
+    "oms": 3
+  },
+  "note": "Cờ chưa phải lỗi xác nhận. Chưa đủ điều kiện nộp nếu còn TODO hoặc thiếu kiểm tay."
+}
