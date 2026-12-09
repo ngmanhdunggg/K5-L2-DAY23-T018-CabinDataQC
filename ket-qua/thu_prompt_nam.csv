@@ -1,0 +1,11 @@
+ca,ky_vong,thuc_te,so_co,ket_qua
+missing,thieu_phieu,thieu_phieu,1,PASS
+unknown,phieu_khong_ton_tai,phieu_khong_ton_tai,1,PASS
+wrong_person,phieu_sai_nguoi,phieu_sai_nguoi,1,PASS
+withdrawn,phieu_khong_hop_le,phieu_khong_hop_le,1,PASS
+unchecked,phieu_khong_hop_le,phieu_khong_hop_le,1,PASS
+valid_real,0 cờ,0 cờ,0,PASS
+synth_no_consent,0 cờ,0 cờ,0,PASS
+synthetic_no_consent,0 cờ,0 cờ,0,PASS
+not_withdrawn,0 cờ,0 cờ,0,PASS
+shared_valid_consent,0 cờ,0 cờ,0,PASS
