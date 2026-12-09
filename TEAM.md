@@ -69,19 +69,24 @@
 
 - Kiểm tay ít nhất 20 cờ, gồm toàn bộ cờ OMS mức cao do script nhóm tạo; phân bổ thêm nếu 20 cờ chưa bao phủ đủ.
 - Mỗi thành viên ghi bằng chứng và kết luận cho cờ mình nhận.
-- Mỗi người push thẳng nhánh main, chỉ stage thư mục ban-giao/<MSSV>/ của mình. Quy trình và tên tệp xem ban-giao/README.md. Thành viên bàn giao hàm TODO trong todo.py; lead tích hợp vào src/kiem_cabin.py, tệp kết quả và báo cáo chung.
+- Mỗi người làm trên nhánh riêng, push nhánh và mở Pull Request vào main. Lead kiểm tra kết quả chạy, xử lý tích hợp và merge; sau đó cả nhóm pull main. Chỉ sửa hàm TODO được giao và tệp của mình.
 - Issue phải điền đủ các cột theo mau/issue_list.csv, dùng mã không trùng; người lead thống nhất mã khi tổng hợp. Cờ hồ sơ dùng bảng/khóa dòng/cột, cờ DMS/OMS dùng clip/frame hoặc image/annotation ID cùng ảnh hay tọa độ.
 - Kiểm tay là xác nhận cờ, không sửa dữ liệu đầu vào của bài; đề xuất việc cần làm trong issue. Không kết luận lỗi thật chỉ từ kết quả script.
 - Mỗi thành viên viết report/team/<MSSV>_<HoTen>.md, tự nộp URL fork trên LMS và nộp riêng Ô 5 theo SUBMISSION.md.
 - Giữ Ô 5 trong local/, không đưa lên Git.
 
-## Thư mục bàn giao trên main
+## Nhánh và cấu trúc bàn giao qua Pull Request
 
-| Thành viên | Thư mục | Hàm cần bàn giao |
+| Thành viên | Nhánh | Hàm cần bàn giao |
 | --- | --- | --- |
-| Vũ Hoàng Nam | ban-giao/2A202603268/ | TODO-1/2 và prompt_ai.md |
-| Lê Văn Khởi | ban-giao/2A202603290/ | TODO-3/4/5 |
-| Hoàng Quốc Mạnh | ban-giao/2A202603219/ | TODO-7 |
-| Vũ Tiến Vinh | ban-giao/2A202603269/ | TODO-6 |
+| Vũ Hoàng Nam | nam/hoso-todo1-2 (đã merge) | TODO-1/2 và prompt_ai.md |
+| Lê Văn Khởi | feat/dms-khoi (đã merge) | TODO-3/4/5 |
+| Hoàng Quốc Mạnh | feat/manh-pose | TODO-7 |
+| Vũ Tiến Vinh | feat/vinh-seatbelt | TODO-6 |
 
-Lead chuyển báo cáo cá nhân từ thư mục bàn giao sang report/team/<MSSV>_<HoTen>.md khi tích hợp, bảo đảm đúng cấu trúc nộp của SUBMISSION.md.
+- Code đặt trong src/kiem_cabin.py, module thêm đặt trong src/ theo SUBMISSION.md.
+- Issue cá nhân đặt tại ket-qua/issue_list_<ten>.csv, ảnh tại ket-qua/issue/<ten>/; giữ nguyên bằng chứng của Nam và Khởi đã merge.
+- Log/report luyện dùng tên có hậu tố cá nhân để tránh ghi đè; báo cáo cá nhân tại report/team/<MSSV>_<HoTen>.md.
+- Lead tổng hợp ket-qua/issue_list.csv, report_CAB-B01.csv và report/team/group_report.md sau khi tích hợp.
+- PR ghi rõ TODO đã làm, lệnh chạy, kết quả CAB-L01, bằng chứng và hạn chế; không yêu cầu một bước kiểm chéo giữa thành viên riêng.
+- Người mới bắt đầu: pull main khi working tree sạch, tạo nhánh bằng git switch -c <ten-nhanh>, làm bài và commit đúng tệp, git push -u origin <ten-nhanh>, rồi mở PR vào main. Không force push main.
